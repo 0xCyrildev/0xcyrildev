@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" role="img" font-family='ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'>
+  <title>I just love breaking shit</title>
+  <rect width="760" height="230" fill="#0A0A0B"/>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#1A1A1D"/>
+    </pattern>
+  </defs>
+  <rect width="760" height="230" fill="url(#dots)"/>
+  <path d="M18 46V18h28" fill="none" stroke="#3A3A40"/>
+  <path d="M742 46V18h-28" fill="none" stroke="#3A3A40"/>
+  <path d="M18 184v28h28" fill="none" stroke="#3A3A40"/>
+  <path d="M742 184v28h-28" fill="none" stroke="#3A3A40"/>
+  <text x="40" y="64" font-size="12" letter-spacing="4" fill="#6E6E76">CYRIL / SECURITY ENGINEERING</text>
+  <text x="38" y="132" font-size="47" font-weight="700" letter-spacing="1" fill="#ECECEE">I JUST LOVE</text>
+  <text x="38" y="184" font-size="47" font-weight="700" letter-spacing="1" fill="none" stroke="#ECECEE" stroke-width="1.1">BREAKING SHIT</text>
+  <text x="722" y="212" font-size="12" fill="#6E6E76" text-anchor="end">0xCyrildev</text>
+  <line x1="40" y1="212" x2="120" y2="212" stroke="#3A3A40"/>
+</svg>
